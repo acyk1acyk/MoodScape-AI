@@ -2,7 +2,7 @@
 
 **Transform your emotions into art and discover places that match your mood.**
 
-MoodScape AI is an innovative iOS app that combines creative expression through drawing with AI-powered mood analysis. It provides personalized place recommendations using dynamic content mappings managed by Storyblok CMS and a mock API for place data.
+MoodScape AI is a gamified location-discovery iOS app that replaces the traditional search bar with creative expression. By combining sketch-based input with AI-powered user intent analysis, the app translates a user’s drawing into hyper-personalized place recommendations. Venue data is dynamically managed via Storyblok CMS and a mock API.
 
 ---
 
@@ -12,36 +12,36 @@ MoodScape AI is an innovative iOS app that combines creative expression through 
 
 ## Core Features
 
-*   **Mood Drawing Canvas**: An intuitive interface with advanced tools for freeform drawing to express your emotions.
-*   **AI-Powered Mood Analysis**: The app recognizes 14 moods (like Happy, Calm, and Creative) from your drawings, complete with confidence scores and visual indicators.
-*   **Smart Place Recommendations**: Get mood-based suggestions for cafes, parks, libraries, and more, with categories dynamically fetched from Storyblok.
-*   **Favorites & Offline Support**: Save your favorite places for later and get recommendations even when you're offline, thanks to a local data fallback.
-*   **Comprehensive History & Profile**: Track your mood journey over time and customize your experience with multi-language support and theme settings.
+*   **Sketch-to-Search Canvas**: An intuitive interface with advanced freeform drawing tools that lets users sketch their current vibe or desired atmosphere instead of typing keywords.
+*   **AI User Intent Analysis**: The app evaluates drawings to recognize 14 distinct user states (e.g., Energetic, Chill, Creative). [Note: The underlying LLM architecture includes strict brand-safety guardrails to gracefully handle edge-case inputs without generating PR liabilities.]
+*   **Smart Venue Recommendations**: Delivers highly personalized, context-aware suggestions for cafes, parks, arcades, and libraries, dynamically fetched from Storyblok.
+*   **Favorites & Offline Support**: Save favorite venues for later and access localized recommendations even without a network connection.
+*   **Activity History**: Gamifies the user experience by tracking discovery journeys over time.
 
 ---
 
 ## How to Use
 
-MoodScape AI is designed to guide you from creative expression to personalized discovery in a few simple steps.
+MoodScape AI is designed to guide you from a blank canvas to a real-world destination in seconds.
 
-1.  **Express Your Mood** (`Draw` Tab)
+1.  **Sketch Your Vibe** (`Draw` Tab)
     *   Navigate to the **Draw** tab, which features a blank canvas.
     *   Use the intuitive toolbar to select colors and brush sizes, and draw whatever comes to mind.
     *   Once your creation is complete, tap the analyze button (magnifying glass) to submit it to the AI for analysis.
 
 2.  **View Your Analysis & Recommendations**
-    *   Instantly after analysis, your current mood (e.g., "Creative") will appear on the **Draw** screen, along with a few initial "Places to Visit" tailored to that feeling.
-    *   For a deeper dive, tap "View Details" to explore your "Mood Journey," which includes your emotional fingerprint, triggers, and suggested actions.
-    *   Tap "View All" to see a comprehensive list of all recommended places for your current mood, which you can then filter and sort.
+    *   Instantly after analysis, your current mood (e.g., "Creative") will appear on the **Draw** screen, along with a few initial "Places to Visit" tailored to that specific vibe.
+    *   For a deeper dive, tap "View Details" to explore your "Lifestyle Breakdown" which replaces standard search filters with a fun, engaging aesthetic profile and suggested activity types.
+    *   Tap "View All" to explore a comprehensive, filterable list of recommended venues.
 
 3.  **Explore Your City** (`Explore` Tab)
     *   Switch to the **Explore** tab for a broader discovery experience.
-    *   Here, you can browse all places on an interactive map or filter by different moods ("Excited," "Stressed," etc.) or by place types like Cafe, Park, or Library.
+    *   Here, you can browse all places on an interactive map or filter by different vibes ("Excited," "Stressed," etc.) or by categories like Cafe, Park, or Library.
 
-4.  **Reflect on Your Journey** (`History` & `Me` Tabs)
-    *   Visit the **History** tab to see a calendar and a chronological list of your past drawings and their associated moods.
+4.  **Track Your History** (`History` & `Me` Tabs)
+    *   Visit the **History** tab to view a calendar of your past sketches and venue discoveries, acting as a visual diary of your city explorations.
     *   Tap on any entry to view the drawing details.
-    *   Go to the **Me** tab to see your profile, view your stats (like total mood records), and access your saved creations and places.
+    *   Go to the **Me** tab to manage your profile, view engagement stats, and organize your saved locations.
 
 ---
 
